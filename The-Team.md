@@ -1,9 +1,9 @@
-# Jesse Griggs
+## Jesse Griggs
 
-# Ian Lunsford
+## Ian Lunsford
 
-# Eric Mehiel
+## Eric Mehiel
 
-# Trent Voris
+## Trent Voris
 
-# Morgan Yost
+## Morgan Yost
