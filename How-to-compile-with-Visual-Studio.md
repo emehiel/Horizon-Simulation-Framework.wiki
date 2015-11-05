@@ -28,3 +28,5 @@ WIN32;_DEBUG;_CONSOLE;_WINSOCKAPI_
 If these are not in the _Preprocessor Definition _list, add them!
 
 That should do it.  If you have additional issues, please let me know.
+
+Here is some info from Steve regarding VS Community:
